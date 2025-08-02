@@ -1,0 +1,5 @@
+This example.txt is an example file.
+
+This file will be encrypted and decrypted.
+
+---THE END---

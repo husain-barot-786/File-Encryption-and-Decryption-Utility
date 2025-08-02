@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secret key file (optional to exclude)
+# Uncomment if you prefer not to commit secret.key:
+# secret.key
+
+# VS Code settings
+.vscode/
+
+# Python virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# Distribution / packaging
+.build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and databases
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
